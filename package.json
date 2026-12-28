@@ -9,6 +9,8 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@heroui/react": "^3.2.9",
+    "@heroui/styles": "^3.2.9",
     "next": "^15.5.31",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
